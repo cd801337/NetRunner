@@ -1,10 +1,11 @@
 # NetRunner
 ```
-Netrunner v1.0.0 (multipurpose socket tool) ~by 0xcd80
-listen:  netrunner -l PORT [-e]
-connect: netrunner HOST PORT [-e]
+Netrunner v1.1.0 (multipurpose socket tool) ~by 0xcd80
+listen:  netrunner -l PORT [-e COMMAND] [-u]
+connect: netrunner HOST PORT [-e COMMAND] [-u]
 -l PORT      Listen for connections
 -e COMMAND   Execute commands
+-u           UDP
 ```
 ## Compile
 ### Linux 64bits
